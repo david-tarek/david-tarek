@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm David 👋
 
-<!--
-**david-tarek/david-tarek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Ain Shams University, currently building strong foundations in programming, computer science, and backend development.
 
-Here are some ideas to get you started:
+My long-term goal is to become a Secure Full-Stack Developer with a strong understanding of how applications work, from backend systems and databases to frontend development and application security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Current Focus
+
+I'm currently focusing on:
+
+- C++
+- Problem Solving
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Backend Fundamentals
+
+I'm starting with C++ to strengthen my programming logic, problem-solving skills, and understanding of core computer science concepts.
+
+## 🚀 My Learning Path
+
+C++ & Problem Solving  
+↓  
+Object-Oriented Programming  
+↓  
+Data Structures & Algorithms  
+↓  
+Databases & SQL  
+↓  
+Backend Development  
+↓  
+Frontend Development  
+↓  
+Application Security
+
+## 🛠️ Currently Learning
+
+- C++
+- Git
+- GitHub
+
+## 📚 Problem Solving
+
+I'm consistently practicing problem-solving and documenting my learning journey and solutions on GitHub.
+
+## 🎯 Goal
+
+Build strong computer science fundamentals and grow into a Secure Full-Stack Developer capable of building reliable and secure applications.
+
+---
+
+> Learning step by step, building projects, and improving through consistent practice.
