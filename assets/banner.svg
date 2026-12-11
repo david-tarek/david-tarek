@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="315" viewBox="0 0 1200 315" role="img" aria-labelledby="title desc">
+  <title id="title">David Tarek — profile banner</title>
+  <desc id="desc">Computer Science student at Ain Shams University. Backend first, full-stack next, application security long-term. Cairo, Egypt. Learning path: 01 Foundations, now; 02 OOP, now; 03 Backend, next.</desc>
+  <defs>
+    <radialGradient id="glow-cyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#22D3EE" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#8B5CF6" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="rule-alt" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F8FAFC" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F8FAFC" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#F8FAFC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="path-line" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0.3"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      .glow-cyan { transform-origin: 220px 260px; }
+      .glow-violet { transform-origin: 1080px 70px; }
+      .grid-drift { will-change: transform; }
+      .pulse { transform-box: fill-box; transform-origin: center; opacity: 0; }
+      .rule-alt { opacity: 0; }
+      .sheen-band { transform: translateX(-300px); }
+      .glyph { opacity: 0.04; }
+      @media (prefers-reduced-motion: no-preference) {
+        .grid-drift { animation: grid-drift 10.8s linear infinite; }
+        .glow-cyan { animation: glow-cyan 10.8s ease-in-out infinite; }
+        .glow-violet { animation: glow-violet 10.8s ease-in-out infinite; }
+        .rule-alt { animation: rule-alt 10.8s ease-in-out infinite; }
+        .sheen-band { animation: sheen 10.8s linear infinite; }
+        .glyph { animation: glyph-fade 10.8s ease-in-out infinite; }
+        .pulse-1 { animation: pulse 3.6s ease-out infinite; }
+        .pulse-2 { animation: pulse 3.6s ease-out 0.6s infinite; }
+      }
+      @keyframes grid-drift {
+        from { transform: translate(0, 0); }
+        to { transform: translate(-32px, -32px); }
+      }
+      @keyframes glow-cyan {
+        0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.85; }
+        50% { transform: translate(26px, -16px) scale(1.08); opacity: 1; }
+      }
+      @keyframes glow-violet {
+        0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.9; }
+        50% { transform: translate(-22px, 14px) scale(1.06); opacity: 0.65; }
+      }
+      @keyframes rule-alt {
+        0%, 100% { opacity: 0; }
+        50% { opacity: 0.7; }
+      }
+      @keyframes sheen {
+        from { transform: translateX(-300px); }
+        to { transform: translateX(1500px); }
+      }
+      @keyframes glyph-fade {
+        0%, 100% { opacity: 0.04; }
+        50% { opacity: 0.07; }
+      }
+      @keyframes pulse {
+        0% { transform: scale(1); opacity: 0.7; }
+        70%, 100% { transform: scale(2.3); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="315" fill="#0B1020"/>
+  <g class="glow-cyan">
+    <ellipse cx="220" cy="260" rx="520" ry="250" fill="url(#glow-cyan)"/>
+  </g>
+  <g class="glow-violet">
+    <ellipse cx="1080" cy="70" rx="520" ry="320" fill="url(#glow-violet)"/>
+  </g>
+  <g class="grid-drift">
+    <rect x="-64" y="-64" width="1328" height="443" fill="url(#grid)"/>
+  </g>
+
+  <g font-family="Consolas, monospace" fill="#F8FAFC">
+    <text class="glyph" x="690" y="78" font-size="42">{ }</text>
+    <text class="glyph" x="618" y="190" font-size="46">01</text>
+    <text class="glyph" x="1152" y="196" font-size="26" text-anchor="end">&lt;/&gt;</text>
+    <text class="glyph" x="646" y="258" font-size="22">//</text>
+  </g>
+
+  <text x="48" y="48" font-family="Consolas, monospace" font-size="13" letter-spacing="2.4" fill="#22D3EE" fill-opacity="0.95">// COMPUTER SCIENCE · AIN SHAMS UNIVERSITY</text>
+
+  <text x="48" y="128" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="64" font-weight="600" fill="#F8FAFC">David Tarek</text>
+
+  <text x="48" y="172" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18" font-weight="400"><tspan fill="#22D3EE">Backend first</tspan><tspan fill="#94A3B8"> · Full-stack next · Application security long-term</tspan></text>
+
+  <circle cx="54" cy="207" r="3" fill="#22D3EE"/>
+  <text x="66" y="212" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14" fill="#94A3B8">Cairo, Egypt</text>
+
+  <path d="M870 100 V216" stroke="url(#path-line)" stroke-width="2" fill="none"/>
+  <circle cx="870" cy="100" r="7" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
+  <circle cx="870" cy="100" r="2.8" fill="#22D3EE"/>
+  <circle class="pulse pulse-1" cx="870" cy="100" r="7" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
+  <circle cx="870" cy="158" r="7" fill="none" stroke="#8B5CF6" stroke-width="1.5"/>
+  <circle cx="870" cy="158" r="2.8" fill="#8B5CF6"/>
+  <circle class="pulse pulse-2" cx="870" cy="158" r="7" fill="none" stroke="#8B5CF6" stroke-width="1.5"/>
+  <circle cx="870" cy="216" r="7" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+  <circle cx="870" cy="216" r="2.8" fill="#94A3B8"/>
+
+  <g font-family="Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#94A3B8" fill-opacity="0.8">
+    <text x="900" y="105">01</text>
+    <text x="900" y="163">02</text>
+    <text x="900" y="221">03</text>
+  </g>
+  <g font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="17" fill="#F8FAFC">
+    <text x="938" y="106">Foundations</text>
+    <text x="938" y="164">OOP</text>
+    <text x="938" y="222" fill-opacity="0.78">Backend</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="9" letter-spacing="1">
+    <rect x="1072" y="90" width="40" height="20" rx="10" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55"/>
+    <text x="1092" y="104" text-anchor="middle" fill="#22D3EE">NOW</text>
+    <rect x="1072" y="148" width="40" height="20" rx="10" fill="#8B5CF6" fill-opacity="0.12" stroke="#8B5CF6" stroke-opacity="0.55"/>
+    <text x="1092" y="162" text-anchor="middle" fill="#8B5CF6">NOW</text>
+    <rect x="1072" y="206" width="40" height="20" rx="10" fill="#94A3B8" fill-opacity="0.08" stroke="#94A3B8" stroke-opacity="0.3"/>
+    <text x="1092" y="220" text-anchor="middle" fill="#94A3B8">NEXT</text>
+  </g>
+
+  <rect x="0" y="311" width="1200" height="4" fill="url(#rule)"/>
+  <rect class="rule-alt" x="0" y="311" width="1200" height="4" fill="url(#rule-alt)"/>
+  <g class="sheen-band">
+    <rect x="0" y="309" width="220" height="8" fill="url(#sheen)"/>
+  </g>
+</svg>
