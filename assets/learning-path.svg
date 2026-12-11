@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Learning path. Now: C++ foundations and OOP coursework. Next: data structures and algorithms, SQL and databases, backend APIs. Later: full-stack development and application security.">
+  <defs>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="#0B1020"/>
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#94A3B8" stroke-opacity="0.18"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#rule)"/>
+  <text x="48" y="34" font-family="Consolas, monospace" font-size="13" letter-spacing="2" fill="#22D3EE" fill-opacity="0.95">LEARNING PATH</text>
+  <text x="1152" y="34" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8" fill-opacity="0.8">a direction, not a completion score</text>
+  <rect x="48" y="58" width="336" height="190" rx="18" fill="#151B2B" stroke="#22D3EE" stroke-opacity="0.34"/>
+    <text x="72" y="92" font-family="Consolas, monospace" font-size="13" letter-spacing="2" fill="#22D3EE">01 / NOW</text>
+    <text x="72" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#F8FAFC" fill-opacity="0.94">C++ foundations</text>
+    <text x="72" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#F8FAFC" fill-opacity="0.94">OOP coursework</text>
+  <rect x="432" y="58" width="336" height="190" rx="18" fill="#151B2B" stroke="#8B5CF6" stroke-opacity="0.34"/>
+    <text x="456" y="92" font-family="Consolas, monospace" font-size="13" letter-spacing="2" fill="#8B5CF6">02 / NEXT</text>
+    <text x="456" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#F8FAFC" fill-opacity="0.94">Data structures &amp; algorithms</text>
+    <text x="456" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#F8FAFC" fill-opacity="0.94">SQL &amp; databases</text>
+    <text x="456" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#F8FAFC" fill-opacity="0.94">Backend APIs</text>
+  <rect x="816" y="58" width="336" height="190" rx="18" fill="#151B2B" stroke="#94A3B8" stroke-opacity="0.2"/>
+    <text x="840" y="92" font-family="Consolas, monospace" font-size="13" letter-spacing="2" fill="#94A3B8">03 / LATER</text>
+    <text x="840" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#F8FAFC" fill-opacity="0.78">Full-stack development</text>
+    <text x="840" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#F8FAFC" fill-opacity="0.78">Application security</text>
+  <path d="M392 153 H420 M412 145 L420 153 L412 161" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+  <path d="M776 153 H804 M796 145 L804 153 L796 161" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+  <text x="48" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94A3B8" fill-opacity="0.86">C++ foundations → OOP → DSA and databases → Backend → Full-stack → Application security</text>
+</svg>

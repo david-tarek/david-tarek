@@ -1,51 +1,60 @@
-# Hi, I'm David 👋
+<div align="center">
+  <img src="assets/banner.gif" alt="David Tarek — Computer Science student at Ain Shams University. Backend-first, building strong C++ foundations. Cairo, Egypt." width="100%" />
+  <p><a href="assets/banner-static.png">Static version of the banner (PNG, 1200 × 315)</a></p>
+</div>
 
-I'm a Computer Science student at Ain Shams University, currently building strong foundations in programming, computer science, and backend development.
+Computer Science student · Cairo, Egypt
 
-My long-term goal is to become a Secure Full-Stack Developer with a strong understanding of how applications work, from backend systems and databases to frontend development and application security.
+<p><strong>Backend first · Full-stack next · Application security long-term</strong></p>
 
-## 🎯 Current Focus
+I build strong foundations in C++ and problem solving, and I document the work as I go. My immediate focus is backend development; the long-term goal is secure full-stack engineering.
 
-I'm currently focusing on:
+## Featured work
 
-- C++
-- Problem Solving
-- Object-Oriented Programming
-- Data Structures & Algorithms
-- Backend Fundamentals
+[![College Programming Sheets — C++ solutions, explanations, and study resources for COMP 205 OOP, with 40+ solutions across 11 sheets and four cohorts.](assets/card-college.svg)](https://github.com/david-tarek/college-programming-sheets)
 
-I'm starting with C++ to strengthen my programming logic, problem-solving skills, and understanding of core computer science concepts.
+**[College Programming Sheets](https://github.com/david-tarek/college-programming-sheets)** — COMP 205 OOP solutions, explanations, and study notes across four cohorts.
 
-## 🚀 My Learning Path
+[![C++ Problem Solving — 290+ standalone solutions across 14 fundamentals sections, plus 80+ Codeforces practice files.](assets/card-problem-solving.svg)](https://github.com/david-tarek/cpp-problem-solving)
 
-C++ & Problem Solving  
-↓  
-Object-Oriented Programming  
-↓  
-Data Structures & Algorithms  
-↓  
-Databases & SQL  
-↓  
-Backend Development  
-↓  
-Frontend Development  
-↓  
-Application Security
+**[C++ Problem Solving](https://github.com/david-tarek/cpp-problem-solving)** — standalone fundamentals and Codeforces practice, organized by topic.
 
-## 🛠️ Currently Learning
+[![C++ Mini Projects — two console applications built while learning the fundamentals.](assets/card-mini-projects.svg)](https://github.com/david-tarek/cpp-mini-projects)
 
-- C++
-- Git
-- GitHub
+**[C++ Mini Projects](https://github.com/david-tarek/cpp-mini-projects)** — two console applications: a finance calculator and a store management system.
 
-## 📚 Problem Solving
+## Toolbox
 
-I'm consistently practicing problem-solving and documenting my learning journey and solutions on GitHub.
+| Working with | Learning now | Next |
+| --- | --- | --- |
+| C++, Git, GitHub | OOP, C#/.NET, problem solving | DSA, SQL and databases, backend APIs, full-stack, application security |
 
-## 🎯 Goal
+## Path
 
-Build strong computer science fundamentals and grow into a Secure Full-Stack Developer capable of building reliable and secure applications.
+![Learning path. Now: C++ foundations and OOP coursework. Next: data structures and algorithms, SQL and databases, backend APIs. Later: full-stack development and application security.](assets/learning-path.svg)
+
+`C++ foundations → OOP → DSA and databases → Backend → Full-stack → Application security`
+
+- **Now:** C++ foundations and OOP coursework.
+- **Next:** data structures and algorithms, SQL and databases, backend APIs.
+- **Later:** full-stack development and application security.
+
+## About
+
+Computer Science student at Ain Shams University, Faculty of Science — Department of Computer Science (Single Major).
+
+Based in Cairo, Egypt. Working toward building reliable, secure full-stack applications.
+
+## Connect With Me
+
+<p>
+  <a href="https://github.com/david-tarek"><img src="assets/icons/github.svg" alt="GitHub" width="20" height="20" /> GitHub</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/david-tarek-2b07a83a4/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" width="20" height="20" /> LinkedIn</a>
+</p>
+
+The best place to follow the work is here on GitHub. Each repository README includes scope, build instructions, and limitations.
 
 ---
 
-> Learning step by step, building projects, and improving through consistent practice.
+Building foundations in public — one repository at a time.
