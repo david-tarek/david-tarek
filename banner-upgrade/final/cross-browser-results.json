@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-12T12:12:13.225Z",
+  "capturedAt": "2026-12-12T12:37:03.167Z",
   "readme": "https://github.com/david-tarek/david-tarek/blob/motion/banner-upgrade/README.md",
   "branch": "motion/banner-upgrade",
   "engines": {
@@ -37,11 +37,11 @@
           "bodyBackground": "rgb(13, 17, 23)",
           "scale": 1,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\desktop-dark-a.png",
-          "bytes": 148040,
-          "sha256": "b3c391d52a581c5d5685349954616546b9176fe9b307bbc72074c50d54d7b71d",
+          "bytes": 148090,
+          "sha256": "a688607d73eb8c7cd8e79acc0ee3e267feb1b82bb12e0c6ced1886549742de72",
           "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\desktop-dark-b.png",
-          "secondBytes": 145078,
-          "secondSha256": "43a246c01d5da618cbf19b70f19867ad6e9fb26022381286cec90772aaa5311e",
+          "secondBytes": 145201,
+          "secondSha256": "5a10fc524a99f63dd1361d70b62e0e045a6decd85a73d7bb041ae25e069f5bd0",
           "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
@@ -113,12 +113,12 @@
           "bodyBackground": "rgb(255, 255, 255)",
           "scale": 1,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\desktop-light-a.png",
-          "bytes": 150538,
-          "sha256": "6219df448e6f0c84ab1da75884cbf75bfecc0c88c8c2839855d15b9b437472ba",
-          "secondScreenshot": null,
-          "secondBytes": null,
-          "secondSha256": null,
-          "framesDiffer": null,
+          "bytes": 147689,
+          "sha256": "c135ad78c6edcc286c9751118be3c88c09cc12e9274563ac5b98c9642af358d3",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\desktop-light-b.png",
+          "secondBytes": 146781,
+          "secondSha256": "559904d56e797ffc4eb24bdc478b065eb73eac103c002efcf98ceccd8824038e",
+          "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
             {
@@ -130,6 +130,44 @@
               "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner.svg",
               "status": 200,
               "contentType": "image/svg+xml"
+            }
+          ]
+        },
+        "desktop-light-reduced": {
+          "src": "/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner.svg",
+          "currentSrc": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+          "naturalWidth": 1200,
+          "naturalHeight": 315,
+          "renderedWidth": 861,
+          "renderedHeight": 226,
+          "left": 370,
+          "right": 1231,
+          "articleWidth": 861,
+          "viewportWidth": 1280,
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "prefersReducedMotion": true,
+          "colorMode": "auto",
+          "bodyBackground": "rgb(255, 255, 255)",
+          "scale": 1,
+          "screenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\desktop-light-reduced-a.png",
+          "bytes": 131080,
+          "sha256": "4ff04e5a67fa23b33f89769fa40a224688b75ac2cf25efb970e9a70104b140e9",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\desktop-light-reduced-b.png",
+          "secondBytes": 131080,
+          "secondSha256": "4ff04e5a67fa23b33f89769fa40a224688b75ac2cf25efb970e9a70104b140e9",
+          "framesDiffer": false,
+          "layoutShift": 0,
+          "imageResponses": [
+            {
+              "url": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+              "status": 302,
+              "contentType": "text/html; charset=utf-8"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner-static.png",
+              "status": 200,
+              "contentType": "image/png"
             }
           ]
         },
@@ -151,11 +189,11 @@
           "bodyBackground": "rgb(13, 17, 23)",
           "scale": 2,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\mobile-dark-a.png",
-          "bytes": 80129,
-          "sha256": "9574fde70da5baa3f92793841a7e6d3e96b3ad6e231056e03468ecd3ee1efa37",
+          "bytes": 81033,
+          "sha256": "bc5587d567cd49d1fc787244b19ce894229bef0567b4c531366cc6f634e7f4e8",
           "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\mobile-dark-b.png",
-          "secondBytes": 79634,
-          "secondSha256": "4da78e56f4724707cb401ef033d1457992cc28410ec4e08dcfad915e3ea84ff6",
+          "secondBytes": 79866,
+          "secondSha256": "97ab6a70f03aaa4ed86ccd74b455703f2c13b4133f279793b1d7d348e86b05f8",
           "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
@@ -227,12 +265,12 @@
           "bodyBackground": "rgb(255, 255, 255)",
           "scale": 2,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\mobile-light-a.png",
-          "bytes": 82305,
-          "sha256": "48f15e62ef8254a161c7ac910fea7cbd28dabf4d7c52690935aaaf7a6f107d50",
-          "secondScreenshot": null,
-          "secondBytes": null,
-          "secondSha256": null,
-          "framesDiffer": null,
+          "bytes": 81936,
+          "sha256": "f6b9961bed5e58df227db2e68944f3d76fcef2168ba41cf0b2266851d29b6435",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\mobile-light-b.png",
+          "secondBytes": 80625,
+          "secondSha256": "94813a7780e20845fb983e91a38c73a7888263171cd535aad12697de57bef57f",
+          "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
             {
@@ -244,6 +282,44 @@
               "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner.svg",
               "status": 200,
               "contentType": "image/svg+xml"
+            }
+          ]
+        },
+        "mobile-light-reduced": {
+          "src": "/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner.svg",
+          "currentSrc": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+          "naturalWidth": 1200,
+          "naturalHeight": 315,
+          "renderedWidth": 309,
+          "renderedHeight": 81.11,
+          "left": 33,
+          "right": 342,
+          "articleWidth": 309,
+          "viewportWidth": 375,
+          "clientWidth": 375,
+          "scrollWidth": 375,
+          "prefersReducedMotion": true,
+          "colorMode": "auto",
+          "bodyBackground": "rgb(255, 255, 255)",
+          "scale": 2,
+          "screenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\mobile-light-reduced-a.png",
+          "bytes": 59289,
+          "sha256": "494d6873022bf77a38c87df94ceba432b4ee541d23bfedb11b39f601aebb8647",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\chromium\\mobile-light-reduced-b.png",
+          "secondBytes": 59289,
+          "secondSha256": "494d6873022bf77a38c87df94ceba432b4ee541d23bfedb11b39f601aebb8647",
+          "framesDiffer": false,
+          "layoutShift": 0,
+          "imageResponses": [
+            {
+              "url": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+              "status": 302,
+              "contentType": "text/html; charset=utf-8"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner-static.png",
+              "status": 200,
+              "contentType": "image/png"
             }
           ]
         }
@@ -283,11 +359,11 @@
           "bodyBackground": "rgb(13, 17, 23)",
           "scale": 1,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\desktop-dark-a.png",
-          "bytes": 85562,
-          "sha256": "69b03f9dc328c548fbf67bdc4e1448ad8fa597d877fe9a392c4e02031866d2be",
+          "bytes": 85764,
+          "sha256": "e6d8990ce82af78c68ee697c07c89f907549ad385b56eca92db74b89be585d1a",
           "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\desktop-dark-b.png",
-          "secondBytes": 84565,
-          "secondSha256": "a7f15b7a830dac1f6d7c574c30f8ea06b8e63e8876dc83b1587b8ee650aaa895",
+          "secondBytes": 85342,
+          "secondSha256": "62e1a5382fbcaf032c72fce7b2dbd07bffc8a4f6b5002ca35d9b6bf6185906cd",
           "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
@@ -359,12 +435,12 @@
           "bodyBackground": "rgb(255, 255, 255)",
           "scale": 1,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\desktop-light-a.png",
-          "bytes": 86405,
-          "sha256": "4244544e945392fdd0004206f4b02852e1305559ec82be69fb10baf0b8be1fe3",
-          "secondScreenshot": null,
-          "secondBytes": null,
-          "secondSha256": null,
-          "framesDiffer": null,
+          "bytes": 87302,
+          "sha256": "329fa25cf3e24077aae609a92003ded3d99b0f5f8b99a8060f052b15376601bb",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\desktop-light-b.png",
+          "secondBytes": 84409,
+          "secondSha256": "cf949c1c96ad7a783a143994d9f5ecb969e793515060b321f74a38370287b42d",
+          "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
             {
@@ -376,6 +452,44 @@
               "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner.svg",
               "status": 200,
               "contentType": "image/svg+xml"
+            }
+          ]
+        },
+        "desktop-light-reduced": {
+          "src": "/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner.svg",
+          "currentSrc": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+          "naturalWidth": 1200,
+          "naturalHeight": 315,
+          "renderedWidth": 861,
+          "renderedHeight": 226.02,
+          "left": 370,
+          "right": 1231,
+          "articleWidth": 861,
+          "viewportWidth": 1280,
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "prefersReducedMotion": true,
+          "colorMode": "auto",
+          "bodyBackground": "rgb(255, 255, 255)",
+          "scale": 1,
+          "screenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\desktop-light-reduced-a.png",
+          "bytes": 205100,
+          "sha256": "5bdc2c67b030b4fad3aec2381a0f6868a3e5a69e4371f35c8463470874d1f06f",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\desktop-light-reduced-b.png",
+          "secondBytes": 205100,
+          "secondSha256": "5bdc2c67b030b4fad3aec2381a0f6868a3e5a69e4371f35c8463470874d1f06f",
+          "framesDiffer": false,
+          "layoutShift": 0,
+          "imageResponses": [
+            {
+              "url": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+              "status": 302,
+              "contentType": "text/html; charset=utf-8"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner-static.png",
+              "status": 200,
+              "contentType": "image/png"
             }
           ]
         },
@@ -397,11 +511,11 @@
           "bodyBackground": "rgb(13, 17, 23)",
           "scale": 2,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\mobile-dark-a.png",
-          "bytes": 49785,
-          "sha256": "f2ef36663f95eb5ecc608ba8211a73ea4daee6932dfa135096c614e1f800097c",
+          "bytes": 51081,
+          "sha256": "12bdd00b8563b44cc9827cb98d36725bce6eb4f710b5b8a5186c0752f1972d86",
           "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\mobile-dark-b.png",
-          "secondBytes": 50061,
-          "secondSha256": "6db5a10c6cecd32cd1c1bb0f97851c6eeddef343a8d90a683b90dfe360391bcc",
+          "secondBytes": 49783,
+          "secondSha256": "01ce80081a58afd580ef701e8be7103ac7045e1b3dc28510dbaa0b57c83cf240",
           "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
@@ -473,12 +587,12 @@
           "bodyBackground": "rgb(255, 255, 255)",
           "scale": 2,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\mobile-light-a.png",
-          "bytes": 51152,
-          "sha256": "66e524a29960fb219a121956843062c0d1cdb5e6bbcd9a6edaa548fc30b2bf31",
-          "secondScreenshot": null,
-          "secondBytes": null,
-          "secondSha256": null,
-          "framesDiffer": null,
+          "bytes": 51343,
+          "sha256": "4bb63f6164533d26aeee5ae66c0668d9facd43de1011ff7a179f3d5e1336923b",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\mobile-light-b.png",
+          "secondBytes": 49294,
+          "secondSha256": "f65607f456ab4e01b45a1b4061a2b189ca5305ad6e48305012bfac41ab121d91",
+          "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
             {
@@ -490,6 +604,44 @@
               "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner.svg",
               "status": 200,
               "contentType": "image/svg+xml"
+            }
+          ]
+        },
+        "mobile-light-reduced": {
+          "src": "/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner.svg",
+          "currentSrc": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+          "naturalWidth": 1200,
+          "naturalHeight": 315,
+          "renderedWidth": 309,
+          "renderedHeight": 81.12,
+          "left": 33,
+          "right": 342,
+          "articleWidth": 309,
+          "viewportWidth": 375,
+          "clientWidth": 375,
+          "scrollWidth": 375,
+          "prefersReducedMotion": true,
+          "colorMode": "auto",
+          "bodyBackground": "rgb(255, 255, 255)",
+          "scale": 2,
+          "screenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\mobile-light-reduced-a.png",
+          "bytes": 105878,
+          "sha256": "4401a4d6d55d372888f4ca3d674b095fffb9b9dba23abf07d60815bd0048ed1f",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\firefox\\mobile-light-reduced-b.png",
+          "secondBytes": 105878,
+          "secondSha256": "4401a4d6d55d372888f4ca3d674b095fffb9b9dba23abf07d60815bd0048ed1f",
+          "framesDiffer": false,
+          "layoutShift": 0,
+          "imageResponses": [
+            {
+              "url": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+              "status": 302,
+              "contentType": "text/html; charset=utf-8"
+            },
+            {
+              "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner-static.png",
+              "status": 200,
+              "contentType": "image/png"
             }
           ]
         }
@@ -529,11 +681,11 @@
           "bodyBackground": "rgb(13, 17, 23)",
           "scale": 1,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\desktop-dark-a.png",
-          "bytes": 51961,
-          "sha256": "37fc09928a1c8531558b25717e49cb6d93213d20140f23c746c1570af02db788",
+          "bytes": 51868,
+          "sha256": "2e9666b928e16c488356af7ee3d32a220e7910055dec4e44cea69ac1442f0988",
           "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\desktop-dark-b.png",
-          "secondBytes": 52296,
-          "secondSha256": "4649aa076f065a8cea7515cf1404d6f7c9cdc7843e82b8d42fa62f52f5089321",
+          "secondBytes": 51972,
+          "secondSha256": "9258e1dd1d662a5bb65ccd6a50cada7fc154f319db228d53e1806d06b865a956",
           "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
@@ -605,12 +757,12 @@
           "bodyBackground": "rgb(255, 255, 255)",
           "scale": 1,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\desktop-light-a.png",
-          "bytes": 51934,
-          "sha256": "381037f2b2c32833640068ef889319b2ed87391b0d6b8245998ebc9454ae65d4",
-          "secondScreenshot": null,
-          "secondBytes": null,
-          "secondSha256": null,
-          "framesDiffer": null,
+          "bytes": 52028,
+          "sha256": "755c21c1695504162a770dd7dd022fa20e4b928b98aa0555ed7f4d46ad4470f8",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\desktop-light-b.png",
+          "secondBytes": 52118,
+          "secondSha256": "630046e7b700bdb4dbaea6507e8acd2efd27e6aec703ecea0b3ef9ecc3d6adff",
+          "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
             {
@@ -622,6 +774,44 @@
               "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner.svg",
               "status": 200,
               "contentType": "image/svg+xml"
+            }
+          ]
+        },
+        "desktop-light-reduced": {
+          "src": "/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner.svg",
+          "currentSrc": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+          "naturalWidth": 1200,
+          "naturalHeight": 315,
+          "renderedWidth": 861,
+          "renderedHeight": 226,
+          "left": 370,
+          "right": 1231,
+          "articleWidth": 861,
+          "viewportWidth": 1280,
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "prefersReducedMotion": true,
+          "colorMode": "auto",
+          "bodyBackground": "rgb(255, 255, 255)",
+          "scale": 1,
+          "screenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\desktop-light-reduced-a.png",
+          "bytes": 146744,
+          "sha256": "ee3cca45b1be4e4dabbfb1b57dd0d6117bba9620c31cdcfb0edf850299ff665d",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\desktop-light-reduced-b.png",
+          "secondBytes": 146744,
+          "secondSha256": "ee3cca45b1be4e4dabbfb1b57dd0d6117bba9620c31cdcfb0edf850299ff665d",
+          "framesDiffer": false,
+          "layoutShift": 0,
+          "imageResponses": [
+            {
+              "url": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+              "status": 302,
+              "contentType": null
+            },
+            {
+              "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner-static.png",
+              "status": 200,
+              "contentType": "image/png"
             }
           ]
         },
@@ -643,11 +833,11 @@
           "bodyBackground": "rgb(13, 17, 23)",
           "scale": 2,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\mobile-dark-a.png",
-          "bytes": 36021,
-          "sha256": "645dc582e832f3b1fb52c678cab05ed2a53b2624d1c0bb294098992d0b712c0d",
+          "bytes": 35916,
+          "sha256": "16dd0c7bee60e216a2afe8c257f2797b881d304d71fe7f321e74e34a69f36a44",
           "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\mobile-dark-b.png",
-          "secondBytes": 36315,
-          "secondSha256": "3a6761713f7704b93b505dbeee89789b6ddcdd882276352aaccc22c5df6a4bc9",
+          "secondBytes": 36339,
+          "secondSha256": "57f0036be2f9f34065a9ce4c18c64d063e6849352fa3e1cb0c63166e159ff51f",
           "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
@@ -719,12 +909,12 @@
           "bodyBackground": "rgb(255, 255, 255)",
           "scale": 2,
           "screenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\mobile-light-a.png",
-          "bytes": 36221,
-          "sha256": "7455027237374e549d3985235c73b324cc91d48bd81500a90abfcb5d3387291a",
-          "secondScreenshot": null,
-          "secondBytes": null,
-          "secondSha256": null,
-          "framesDiffer": null,
+          "bytes": 36114,
+          "sha256": "e12dafbc3579de7c77f98cc71438ce94f2dea625adce86cbc9f8b5208e4d5fad",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\mobile-light-b.png",
+          "secondBytes": 36338,
+          "secondSha256": "94f217101e788a97a7eda9e56aa0888462202cbbf74c24133cc791c4e7fc2916",
+          "framesDiffer": true,
           "layoutShift": 0,
           "imageResponses": [
             {
@@ -736,6 +926,44 @@
               "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner.svg",
               "status": 200,
               "contentType": "image/svg+xml"
+            }
+          ]
+        },
+        "mobile-light-reduced": {
+          "src": "/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner.svg",
+          "currentSrc": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+          "naturalWidth": 1200,
+          "naturalHeight": 315,
+          "renderedWidth": 309,
+          "renderedHeight": 81.11,
+          "left": 33,
+          "right": 342,
+          "articleWidth": 309,
+          "viewportWidth": 375,
+          "clientWidth": 375,
+          "scrollWidth": 375,
+          "prefersReducedMotion": true,
+          "colorMode": "auto",
+          "bodyBackground": "rgb(255, 255, 255)",
+          "scale": 2,
+          "screenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\mobile-light-reduced-a.png",
+          "bytes": 65509,
+          "sha256": "d9b10cbb37933df4ba11bd267ec021762a886aec8691ecb9378a935cc8604cf6",
+          "secondScreenshot": "qa\\stagec\\evidence\\final\\github\\webkit\\mobile-light-reduced-b.png",
+          "secondBytes": 65509,
+          "secondSha256": "d9b10cbb37933df4ba11bd267ec021762a886aec8691ecb9378a935cc8604cf6",
+          "framesDiffer": false,
+          "layoutShift": 0,
+          "imageResponses": [
+            {
+              "url": "https://github.com/david-tarek/david-tarek/raw/motion/banner-upgrade/assets/banner-static.png",
+              "status": 302,
+              "contentType": null
+            },
+            {
+              "url": "https://raw.githubusercontent.com/david-tarek/david-tarek/motion/banner-upgrade/assets/banner-static.png",
+              "status": 200,
+              "contentType": "image/png"
             }
           ]
         }

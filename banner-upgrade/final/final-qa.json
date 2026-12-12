@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-12T12:20:00Z",
+  "capturedAt": "2026-12-12T12:40:00Z",
   "branch": "motion/banner-upgrade",
   "head": "83d6c8b731bce701412582b9f6317adaabdeb9ae",
   "main": "8b7be9b8fd42975f8f9fc6d0b74449c0799c8edb",
@@ -88,16 +88,20 @@
       "mobile": "375 px viewport, 309 px README column, banner 309 x 81.1"
     },
     "themes": ["dark", "light"],
+    "pageStates": 24,
+    "combinationsPerEngine": 8,
+    "matrix": "2 viewports x 2 themes x 2 motion modes",
     "normal": {
       "currentSrc": "banner.svg",
       "animations": 7,
       "framesDifferAfterSeconds": 1.4,
+      "framesDifferInBothThemes": true,
       "allEngines": true
     },
     "reduced": {
       "currentSrc": "banner-static.png",
       "animations": 0,
-      "framesIdentical": true,
+      "framesIdenticalInBothThemes": true,
       "allEngines": true
     },
     "layoutShift": 0,
@@ -137,6 +141,6 @@
     "pixelResults": "E:\\GitHub Rebrand\\qa\\stagec\\pixel-results.json",
     "prRenderResults": "E:\\GitHub Rebrand\\qa\\stagec\\pr-render-results.json",
     "evidenceBranch": "qa/stagec-evidence",
-    "evidenceCommit": "41e699acd17b10b852792b9bb392e8e52cc11cd2"
+    "evidencePath": "banner-upgrade/final"
   }
 }

@@ -11,29 +11,34 @@ This folder is evidence only. It is not part of PR #3's diff.
 ## What was tested
 
 - Actual GitHub branch README at `https://github.com/david-tarek/david-tarek/blob/motion/banner-upgrade/README.md`
-- Chromium 159.0.4402.55 (Microsoft Edge), Firefox 162.0, WebKit 27.2 (Playwright builds)
-- Desktop 1280 px viewport: 861 px README column, banner 861 × 226
-- Mobile 375 px viewport: 309 px README column, banner 309 × 81.1
-- Dark and light page themes, normal and reduced motion
+- Chromium 159.0.4402.55 (Microsoft Edge), Firefox 162.0, and WebKit 27.2 (Playwright builds)
+- 24 page states: 3 engines × 2 viewports (1280 px desktop, 375 px mobile) × 2 themes (dark, light) × 2 motion modes (normal, reduced)
+- Desktop: 861 px README column, banner 861 × 226
+- Mobile: 309 px README column, banner 309 × 81.1 (81.12 in Firefox)
 
 ## Results
 
-- Normal motion: `currentSrc` = `banner.svg`; 7 running animations; captures 1.4 s apart differ in all three engines.
-- Reduced motion: `currentSrc` = `banner-static.png`; 0 animations; captures 1.4 s apart are byte-identical.
-- Layout shift measured 0 at every tested page; no horizontal overflow; no clipping.
+- Normal motion, dark and light: `currentSrc` = `banner.svg`; 7 running animations; captures 1.4 s apart differ in every engine and viewport.
+- Reduced motion, dark and light: `currentSrc` = `banner-static.png`; 0 animations; captures 1.4 s apart are byte-identical in every engine and viewport.
+- Layout shift measured 0 in all 24 page states; `scrollWidth` equalled the viewport; no horizontal overflow or clipping.
+- Page background changed from `rgb(13, 17, 23)` in dark mode to `rgb(255, 255, 255)` in light mode; GitHub reported `data-color-mode="auto"`.
+- Direct SVG pages reported 7 animations normally and 0 under reduced motion in all three engines.
 - Firefox and WebKit were Playwright-driven. Playwright WebKit is not a real-iPhone test.
-- Full machine-readable results: `cross-browser-results.json`.
-- Final pixel/fidelity metrics: `pixel-results.json`.
-- Account close-out: `account-verification.json`.
-- Stats-card decision: `stats-audit.md`.
 
-## Evidence images
+## Evidence files
 
-- `github/chromium/desktop-{dark,light}-page.png` — GitHub page context, dark/light
-- `github/chromium/mobile-{dark,light}-page.png` — GitHub page context, 375 px dark/light
-- `github/chromium/desktop-dark-a.png`, `...-b.png` — normal-motion pair
-- `github/chromium/desktop-dark-reduced-a.png`, `...-b.png` — reduced-motion pair
-- `github/chromium/mobile-dark-a.png`, `...-b.png` — normal mobile pair
-- `github/chromium/mobile-dark-reduced-a.png`, `...-b.png` — reduced mobile pair
-- `github/firefox/` and `github/webkit/` — equivalent captures
+- `STAGE_C_REVIEW_CONTACT_SHEET.png` — single-page review sheet
+- `github/chromium/desktop-{dark,light}-page.png` — GitHub page context, desktop
+- `github/chromium/mobile-{dark,light}-page.png` — GitHub page context, 375 px
+- `github/{chromium,firefox,webkit}/desktop-{dark,light}{,-reduced}-{a,b}.png` — desktop A/B captures
+- `github/{chromium,firefox,webkit}/mobile-{dark,light}{,-reduced}-{a,b}.png` — mobile A/B captures
 - `text-detail-2x.png` — 2× crop of Foundations / OOP / Backend
+- `cross-browser-results.json` — machine-readable results for all 24 states
+- `pixel-results.json` — fidelity and sharpness metrics
+- `final-qa.json` — final QA snapshot
+- `account-verification.json` — account close-out
+- `pr-render-results.json` — PR page rendering check
+- `stats-audit.md` — stats-card decision
+
+Raw evidence is on the evidence-only branch `qa/stagec-evidence` under
+`banner-upgrade/final/`.
