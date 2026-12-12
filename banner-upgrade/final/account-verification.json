@@ -1,0 +1,84 @@
+{
+  "verifiedAt": "2026-12-12",
+  "account": "david-tarek",
+  "bio": {
+    "text": "Computer Science student at Ain Shams University · Backend first, building toward secure full-stack engineering · C++ foundations, learning C#/.NET",
+    "characters": 147,
+    "source": "https://api.github.com/users/david-tarek",
+    "status": "verified"
+  },
+  "pins": {
+    "order": [
+      "david-tarek/college-programming-sheets",
+      "david-tarek/cpp-problem-solving",
+      "david-tarek/cpp-mini-projects"
+    ],
+    "source": "GitHub GraphQL user.pinnedItems",
+    "status": "verified"
+  },
+  "socialPreviews": [
+    {
+      "repository": "david-tarek/david-tarek",
+      "url": "https://repository-images.githubusercontent.com/1300705319/e42452e2-8ce3-4d7c-a4d5-b1fae4609e8b",
+      "http": 200,
+      "contentType": "image/png",
+      "bytes": 582536
+    },
+    {
+      "repository": "david-tarek/college-programming-sheets",
+      "url": "https://repository-images.githubusercontent.com/1425587734/3ff7834c-e7ac-4ad3-85dd-510546d6b954",
+      "http": 200,
+      "contentType": "image/png",
+      "bytes": 581835
+    },
+    {
+      "repository": "david-tarek/cpp-problem-solving",
+      "url": "https://repository-images.githubusercontent.com/1300713403/0467e997-d3ce-45cf-8ec2-c6876e0763c3",
+      "http": 200,
+      "contentType": "image/png",
+      "bytes": 581150
+    },
+    {
+      "repository": "david-tarek/cpp-mini-projects",
+      "url": "https://repository-images.githubusercontent.com/1331272486/6e3c9046-c226-46ce-9886-c363568ce16f",
+      "http": 200,
+      "contentType": "image/png",
+      "bytes": 576241
+    }
+  ],
+  "youtubeFix": {
+    "oldVideoId": "oj5t0Nso6Oo",
+    "newVideoId": "62Ai0p1xUpE",
+    "newTitle": "Bubble Sort | C++ Example",
+    "newChannel": "Portfolio Courses",
+    "duration": "13:20",
+    "pr": "https://github.com/david-tarek/college-programming-sheets/pull/3",
+    "state": "MERGED",
+    "mergeCommit": "58e656322c4b11553c3c2a7d7e79a24289629e37",
+    "mergedAt": "2026-12-11T19:50:43Z",
+    "docsRun": "https://github.com/david-tarek/college-programming-sheets/actions/runs/48862537216",
+    "docsConclusion": "success"
+  },
+  "linkedin": {
+    "url": "https://www.linkedin.com/in/david-tarek-2b07a83a4/",
+    "automatedResult": "normal auth wall with sessionRedirect to the intended profile",
+    "status": "needs David's logged-in visual check"
+  },
+  "stageC": {
+    "pr": "https://github.com/david-tarek/david-tarek/pull/3",
+    "state": "OPEN",
+    "mergeable": "MERGEABLE",
+    "base": "8b7be9b8fd42975f8f9fc6d0b74449c0799c8edb",
+    "head": "4fa612971623125ed2dd98569bce5180fee0bf52",
+    "changedFiles": 2,
+    "additions": 156,
+    "deletions": 8,
+    "checks": {
+      "validate": "pass",
+      "markdown": "pass",
+      "links": "skipping"
+    },
+    "docsRun": "https://github.com/david-tarek/david-tarek/actions/runs/48967915155",
+    "docsConclusion": "success"
+  }
+}

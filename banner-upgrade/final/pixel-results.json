@@ -1,0 +1,107 @@
+{
+  "static-vs-gif0": {
+    "meanMaxChannelDiff": 8.506,
+    "maxChannelDiff": 236,
+    "percentOver8": 10.984,
+    "percentOver24": 3.036,
+    "percentOver64": 2.442
+  },
+  "static-vs-svgbase": {
+    "meanMaxChannelDiff": 1.923,
+    "maxChannelDiff": 25,
+    "percentOver8": 4.838,
+    "percentOver24": 0.007,
+    "percentOver64": 0
+  },
+  "gif0-vs-svg0": {
+    "meanMaxChannelDiff": 8.524,
+    "maxChannelDiff": 236,
+    "percentOver8": 11.198,
+    "percentOver24": 3.039,
+    "percentOver64": 2.444
+  },
+  "gif54-vs-svg54": {
+    "meanMaxChannelDiff": 8.81,
+    "maxChannelDiff": 236,
+    "percentOver8": 11.59,
+    "percentOver24": 3.672,
+    "percentOver64": 2.574
+  },
+  "sharpness2x": {
+    "static": {
+      "mean": 0,
+      "variance": 166.47,
+      "samples": 460800
+    },
+    "gif0": {
+      "mean": 0,
+      "variance": 86.38,
+      "samples": 460800
+    },
+    "gif54": {
+      "mean": 0,
+      "variance": 87.36,
+      "samples": 460800
+    },
+    "svg0": {
+      "mean": 0,
+      "variance": 166.89,
+      "samples": 460800
+    },
+    "svg54": {
+      "mean": 0,
+      "variance": 166.98,
+      "samples": 460800
+    },
+    "svgbase": {
+      "mean": 0,
+      "variance": 167.01,
+      "samples": 460800
+    }
+  },
+  "small343": {
+    "static": {
+      "mean": -0.76,
+      "variance": 2781.39,
+      "samples": 30008
+    },
+    "gif0": {
+      "mean": -0.76,
+      "variance": 2071.23,
+      "samples": 30008
+    },
+    "gif54": {
+      "mean": -0.73,
+      "variance": 2090.67,
+      "samples": 30008
+    },
+    "svg0": {
+      "mean": -0.76,
+      "variance": 2786.81,
+      "samples": 30008
+    },
+    "svg54": {
+      "mean": -0.75,
+      "variance": 2769.41,
+      "samples": 30008
+    },
+    "svgbase": {
+      "mean": -0.75,
+      "variance": 2770.75,
+      "samples": 30008
+    }
+  },
+  "sources": {
+    "static": "../../repos/david-tarek/assets/banner-static.png",
+    "gif0": "frames/gif-0.png",
+    "gif54": "frames/gif-54.png",
+    "svg0": "frames/final-svg-0.png",
+    "svg54": "frames/final-svg-54.png",
+    "svgbase": "frames/final-svg-base.png"
+  },
+  "dimensions": {
+    "width": 1200,
+    "height": 315,
+    "upscale": "all images drawn at 2400x630; SVG rasterized by browser at 2x"
+  }
+}
