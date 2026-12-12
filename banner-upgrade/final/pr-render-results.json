@@ -1,0 +1,64 @@
+{
+  "title": "Stage C: switch profile banner to animated SVG with reduced-motion fallback by david-tarek · Pull Request #3 · david-tarek/david-tarek",
+  "bodyChars": 7481,
+  "images": [
+    {
+      "src": "https://raw.githubusercontent.com/david-tarek/david-tarek/41e699acd17b10b852792b9bb392e8e52cc11cd2/banner-upgrade/final/STAGE_C_REVIEW_CONTACT_SHEET.png",
+      "naturalWidth": 1600,
+      "naturalHeight": 2088,
+      "renderedWidth": 782,
+      "renderedHeight": 1021
+    },
+    {
+      "src": "https://raw.githubusercontent.com/david-tarek/david-tarek/41e699acd17b10b852792b9bb392e8e52cc11cd2/banner-upgrade/final/github/chromium/desktop-dark-page.png",
+      "naturalWidth": 893,
+      "naturalHeight": 500,
+      "renderedWidth": 782,
+      "renderedHeight": 438
+    },
+    {
+      "src": "https://raw.githubusercontent.com/david-tarek/david-tarek/41e699acd17b10b852792b9bb392e8e52cc11cd2/banner-upgrade/final/github/chromium/desktop-light-page.png",
+      "naturalWidth": 893,
+      "naturalHeight": 500,
+      "renderedWidth": 782,
+      "renderedHeight": 438
+    },
+    {
+      "src": "https://raw.githubusercontent.com/david-tarek/david-tarek/41e699acd17b10b852792b9bb392e8e52cc11cd2/banner-upgrade/final/github/chromium/mobile-dark-page.png",
+      "naturalWidth": 666,
+      "naturalHeight": 660,
+      "renderedWidth": 666,
+      "renderedHeight": 660
+    },
+    {
+      "src": "https://raw.githubusercontent.com/david-tarek/david-tarek/41e699acd17b10b852792b9bb392e8e52cc11cd2/banner-upgrade/final/github/chromium/mobile-light-page.png",
+      "naturalWidth": 666,
+      "naturalHeight": 660,
+      "renderedWidth": 666,
+      "renderedHeight": 660
+    },
+    {
+      "src": "https://raw.githubusercontent.com/david-tarek/david-tarek/41e699acd17b10b852792b9bb392e8e52cc11cd2/banner-upgrade/final/text-detail-2x.png",
+      "naturalWidth": 516,
+      "naturalHeight": 352,
+      "renderedWidth": 516,
+      "renderedHeight": 352
+    },
+    {
+      "src": "https://raw.githubusercontent.com/david-tarek/david-tarek/41e699acd17b10b852792b9bb392e8e52cc11cd2/banner-upgrade/final/github/chromium/desktop-dark-reduced-a.png",
+      "naturalWidth": 861,
+      "naturalHeight": 226,
+      "renderedWidth": 782,
+      "renderedHeight": 205
+    }
+  ],
+  "brokenImages": 0,
+  "hasStats": true,
+  "hasSwitch": true,
+  "hasRecommendation": true,
+  "hasRollback": true,
+  "hasCrossBrowser": true,
+  "hasReview": true,
+  "tables": 6,
+  "mojibake": false
+}

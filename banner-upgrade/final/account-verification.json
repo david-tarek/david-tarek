@@ -66,19 +66,29 @@
   },
   "stageC": {
     "pr": "https://github.com/david-tarek/david-tarek/pull/3",
+    "title": "Stage C: switch profile banner to animated SVG with reduced-motion fallback",
     "state": "OPEN",
     "mergeable": "MERGEABLE",
+    "mergeStateStatus": "CLEAN",
     "base": "8b7be9b8fd42975f8f9fc6d0b74449c0799c8edb",
-    "head": "4fa612971623125ed2dd98569bce5180fee0bf52",
-    "changedFiles": 2,
+    "head": "83d6c8b731bce701412582b9f6317adaabdeb9ae",
+    "changedFiles": 4,
     "additions": 156,
-    "deletions": 8,
+    "deletions": 10,
+    "files": [
+      "README.md",
+      "assets/README.md",
+      "assets/banner-static.png",
+      "assets/banner.svg"
+    ],
     "checks": {
       "validate": "pass",
       "markdown": "pass",
       "links": "skipping"
     },
-    "docsRun": "https://github.com/david-tarek/david-tarek/actions/runs/48967915155",
-    "docsConclusion": "success"
+    "docsRun": "https://github.com/david-tarek/david-tarek/actions/runs/48972341638",
+    "docsConclusion": "success",
+    "evidenceBranch": "qa/stagec-evidence",
+    "evidenceCommit": "41e699acd17b10b852792b9bb392e8e52cc11cd2"
   }
 }
