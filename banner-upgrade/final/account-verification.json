@@ -89,6 +89,6 @@
     "docsRun": "https://github.com/david-tarek/david-tarek/actions/runs/48972341638",
     "docsConclusion": "success",
     "evidenceBranch": "qa/stagec-evidence",
-    "evidenceCommit": "41e699acd17b10b852792b9bb392e8e52cc11cd2"
+    "evidencePath": "banner-upgrade/final"
   }
 }
