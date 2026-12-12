@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="315" viewBox="0 0 1200 315" role="img" aria-labelledby="title desc">
+  <title id="title">David Tarek — profile banner</title>
+  <desc id="desc">Computer Science student at Ain Shams University. Backend first, full-stack next, application security long-term. Cairo, Egypt. Learning path: Foundations and OOP now; Backend next.</desc>
+  <defs>
+    <radialGradient id="cyan-glow" gradientUnits="userSpaceOnUse" cx="144" cy="15.75" r="660">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#22D3EE" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet-glow" gradientUnits="userSpaceOnUse" cx="1104" cy="299.25" r="660">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet-glow-2" gradientUnits="userSpaceOnUse" cx="936" cy="56.7" r="336">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.48" stop-color="#22D3EE" stop-opacity="0.055"/>
+      <stop offset="0.55" stop-color="#F8FAFC" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="path-line" gradientUnits="userSpaceOnUse" x1="874" y1="104" x2="874" y2="222">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#8B5CF6" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#94A3B8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="0.52" stop-color="#8B5CF6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="rule-glow" gradientUnits="userSpaceOnUse" cx="0" cy="313" r="54">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="0.35" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" x="0.5" y="0.5" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#F8FAFC" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <style>
+      .shimmer { }
+      .symbol { opacity: 0; }
+      .symbol-1 { opacity: 0.10; }
+      .symbol-2 { opacity: 0.11; }
+      .symbol-3 { opacity: 0.08; }
+      .symbol-4 { opacity: 0.09; }
+      .rule-sweep { opacity: 0; }
+      @media (prefers-reduced-motion: no-preference) {
+        .shimmer { animation: shimmer 10.8s linear infinite; }
+        .symbol { animation: float 10.8s ease-in-out infinite; }
+        .symbol-1 { animation-delay: -2.75s; }
+        .symbol-2 { animation-delay: -5.15s; }
+        .symbol-3 { animation-delay: -7.2s; }
+        .symbol-4 { animation-delay: -9.65s; }
+        .rule-sweep { animation: sweep 10.8s linear infinite; }
+        .rule-glow { animation: sweep-fade 10.8s ease-in-out infinite; }
+      }
+      @keyframes shimmer {
+        from { transform: translateX(-1020px); }
+        to { transform: translateX(1020px); }
+      }
+      @keyframes float {
+        0%, 100% { transform: translate(0, 0); }
+        25% { transform: translate(10px, -7px); }
+        50% { transform: translate(0, 0); }
+        75% { transform: translate(-10px, 7px); }
+      }
+      @keyframes sweep {
+        from { transform: translateX(0); }
+        to { transform: translateX(1200px); }
+      }
+      @keyframes sweep-fade {
+        0%, 100% { opacity: 0; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="315" fill="#0B1020"/>
+  <rect width="1200" height="315" fill="url(#cyan-glow)"/>
+  <rect width="1200" height="315" fill="url(#violet-glow)"/>
+  <rect width="1200" height="315" fill="url(#grid)"/>
+  <g class="shimmer"><rect x="600" y="0" width="504" height="315" fill="url(#shimmer)"/></g>
+  <rect width="1200" height="315" fill="url(#violet-glow-2)"/>
+
+  <g font-family="Consolas, ui-monospace, SFMono-Regular, monospace" fill="#22D3EE">
+    <text class="symbol symbol-1" x="696" y="63" font-size="22">&#123; &#125;</text>
+    <text class="symbol symbol-2" x="1104" y="226.8" font-size="20">&lt;/&gt;</text>
+    <text class="symbol symbol-3" x="840" y="261.45" font-size="26">;</text>
+    <text class="symbol symbol-4" x="624" y="220.5" font-size="18">01</text>
+  </g>
+
+  <text x="64" y="54" font-family="Consolas, ui-monospace, SFMono-Regular, monospace" font-size="13" fill="#22D3EE" fill-opacity="0.92">// COMPUTER SCIENCE · AIN SHAMS UNIVERSITY</text>
+
+  <text x="64" y="134" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="64" font-weight="600" textLength="322" lengthAdjust="spacingAndGlyphs" fill="#F8FAFC">David Tarek</text>
+
+  <text x="64" y="179" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="20" font-weight="600" textLength="535" lengthAdjust="spacingAndGlyphs"><tspan fill="#22D3EE">Backend first</tspan><tspan fill="#94A3B8" fill-opacity="0.95">&#160;· Full-stack next · Application security long-term</tspan></text>
+
+  <circle cx="69" cy="214" r="3.2" fill="#22D3EE"/>
+  <text x="82" y="219" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15" fill="#94A3B8" fill-opacity="0.95">Cairo, Egypt</text>
+
+  <path d="M874 104 V222" stroke="url(#path-line)" stroke-width="1.5" fill="none"/>
+  <g>
+    <circle cx="874" cy="104" r="6.5" fill="#0B1020" stroke="#22D3EE" stroke-opacity="0.95" stroke-width="2"/>
+    <circle cx="874" cy="104" r="2.2" fill="#22D3EE" fill-opacity="0.95"/>
+    <text x="902" y="114" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="28" font-weight="600" textLength="151" lengthAdjust="spacingAndGlyphs" fill="#F8FAFC" fill-opacity="0.95">Foundations</text>
+  </g>
+  <g>
+    <circle cx="874" cy="163" r="6.5" fill="#0B1020" stroke="#8B5CF6" stroke-opacity="0.95" stroke-width="2"/>
+    <circle cx="874" cy="163" r="2.2" fill="#8B5CF6" fill-opacity="0.95"/>
+    <text x="902" y="173" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="28" font-weight="600" fill="#F8FAFC" fill-opacity="0.95">OOP</text>
+  </g>
+  <g>
+    <circle cx="874" cy="222" r="6.5" fill="#0B1020" stroke="#94A3B8" stroke-opacity="0.95" stroke-width="2"/>
+    <circle cx="874" cy="222" r="2.2" fill="#94A3B8" fill-opacity="0.95"/>
+    <text x="902" y="232" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="28" font-weight="600" textLength="98" lengthAdjust="spacingAndGlyphs" fill="#94A3B8" fill-opacity="0.92">Backend</text>
+  </g>
+
+  <rect x="0" y="312" width="1200" height="3" fill="url(#rule)"/>
+  <g class="rule-sweep">
+    <g class="rule-glow">
+      <circle cx="0" cy="313" r="54" fill="url(#rule-glow)"/>
+    </g>
+  </g>
+</svg>
