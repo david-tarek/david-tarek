@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/banner.gif" alt="David Tarek — Computer Science student at Ain Shams University. Backend-first, building strong C++ foundations. Cairo, Egypt." width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.png">
+    <img src="assets/banner.svg" alt="David Tarek — Computer Science student at Ain Shams University. Backend-first, building strong C++ foundations. Cairo, Egypt." width="100%" />
+  </picture>
   <p><a href="assets/banner-static.png">Static version of the banner (PNG, 1200 × 315)</a></p>
 </div>
 

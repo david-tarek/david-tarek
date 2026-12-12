@@ -26,9 +26,9 @@ Additional tints are derived only through opacity. The cyan-to-violet gradient i
 
 | Asset | Dimensions | Intended use |
 | --- | ---: | --- |
-| `banner.gif` | 1200 × 315 | Live animated profile banner; 18 frames at 600 ms each (10.8 s loop) |
-| `banner.svg` | 1200 × 315 | CSS-only animated banner candidate; static-complete base and reduced-motion fallback |
-| `banner-static.png` | 1200 × 315 | Static alternative linked directly below the banner; reduced-motion source for the SVG switch |
+| `banner.gif` | 1200 × 315 | Animated rollback banner; 18 frames at 600 ms each (10.8 s loop); not referenced by the README |
+| `banner.svg` | 1200 × 315 | Active README banner; CSS-only motion, complete static base, and reduced-motion path |
+| `banner-static.png` | 1200 × 315 | Reduced-motion README source and linked static alternative; regenerated from the final SVG base |
 | `card-college.svg` | 1200 × 340 | Featured work card for `college-programming-sheets` |
 | `card-problem-solving.svg` | 1200 × 340 | Featured work card for `cpp-problem-solving` |
 | `card-mini-projects.svg` | 1200 × 340 | Featured work card for `cpp-mini-projects` |
@@ -49,23 +49,22 @@ The repository headers live next to the repositories they belong to:
 ## Motion
 
 - The profile banner is the only animated asset. Its 10.8-second loop is deliberately slow and seamless.
-- The live README uses `banner.gif`. The candidate `banner.svg` keeps the same 1200 × 315 composition and the same 10.8-second loop, but renders as vector artwork with CSS-only motion.
-- GitHub serves the committed SVG as `image/svg+xml` and runs its CSS animations. Branch verification found seven running animations, and the README image resolved to the SVG source.
-- The SVG uses no JavaScript, SMIL, `foreignObject`, or external resources. Its static base is complete before any animation runs.
-- Reduced motion is handled twice: the SVG's CSS is gated by `@media (prefers-reduced-motion: no-preference)`, and the proposed README block uses a `<picture>` source that selects `banner-static.png` when `(prefers-reduced-motion: reduce)` matches. The `<picture>` source is the reliable GitHub path because SVG-as-image documents do not consistently inherit the page preference.
-- Browser verification on the candidate: normal mode loaded `banner.svg` and frames differed after 2.2 s; reduced mode loaded `banner-static.png` and frames were byte-identical.
-- The GIF cannot respond to `prefers-reduced-motion`. The static PNG is linked visibly below the banner, so the README never relies on motion to convey information.
+- The README uses a `<picture>` block: `banner.svg` for normal motion and `banner-static.png` when `(prefers-reduced-motion: reduce)` matches. The visible static-PNG link below the banner remains.
+- `banner.gif` is retained untouched as the rollback banner and motion reference. It is not loaded by the README, so reduced-motion users do not download a GIF that ignores the preference.
+- The SVG keeps the same 1200 × 315 composition and 10.8-second loop. It renders seven CSS animations: one background shimmer, four low-opacity symbol drifts, one top-rule sweep, and one rule-glow fade. No JavaScript, SMIL, `foreignObject`, or external resources are used. Its static base is complete before animation starts.
+- Reduced motion is handled by the `<picture>` source because SVG-as-image documents do not consistently inherit the page preference. The SVG also gates all motion behind `@media (prefers-reduced-motion: no-preference)`, so a direct open is static under reduced motion.
+- Mobile legibility: the three learning-path labels were raised from 18 px to 28 px on the 1200 px artboard, and the numeric `01`/`02`/`03` labels and `NOW`/`NEXT` badges were removed. The main title (64 px) and subtitle (20 px) are unchanged. At the 343 px mobile content width the labels render at about 8 px instead of 5.1 px; the right column remains uncrowded on desktop.
 - Project cards, repository headers, icons, and the learning path are static SVG.
 
 ### Banner facts
 
 | Asset | Bytes | Dimensions | Motion |
 | --- | ---: | ---: | --- |
-| `banner.gif` | 1,192,266 | 1200 × 315 | 18 frames, 600 ms each, 10.8 s loop |
-| `banner.svg` | 8,728 | 1200 × 315 | 7 CSS animations, 10.8 s loop |
-| `banner-static.png` | 334,548 | 1200 × 315 | Static |
+| `banner.gif` | 1,192,266 | 1200 × 315 | 18 frames, 600 ms each, 10.8 s loop (rollback) |
+| `banner.svg` | 7,491 | 1200 × 315 | 7 CSS animations, 10.8 s loop |
+| `banner-static.png` | 227,394 | 1200 × 315 | Static |
 
-The SVG is about 137× smaller than the GIF. The static PNG is served only when the reduced-motion source is selected; the SVG remains the moving source.
+The SVG is about 159× smaller than the GIF. The PNG is regenerated from the final SVG base, so the static and reduced-motion renderings match the vector base. The only intentional composition difference from the GIF is the learning-path label treatment described above.
 
 ## Social previews
 
@@ -75,10 +74,10 @@ GitHub has no API for uploading social preview images. The four PNGs in `social/
 
 1. Reuse the tokens above. Do not introduce new hues.
 2. Keep SVGs self-contained: no scripts, no `foreignObject`, no external images, no external fonts, and no `href` to remote resources.
-3. Keep every SVG under 100 KB and every text element at an effective size of at least 13 px at GitHub's content width.
+3. Keep every SVG under 100 KB. Size text for the 1200 px artboard so it stays at least 13 px effective at GitHub's roughly 861 px desktop content width. Mobile scales the whole banner; keep primary labels legible at 343 px.
 4. Export raster assets at the exact dimensions in the inventory. Do not upscale a smaller export.
 5. Gate non-essential motion behind `@media (prefers-reduced-motion: no-preference)` and provide a static `<picture>` fallback when an animated SVG is used as an image.
 6. Check the rendered result in GitHub's dark and light themes before committing.
 7. Give every image descriptive alt text that repeats the essential information.
 
-`banner.gif`, `banner.svg`, and `banner-static.png` share the same banner layout. The GIF and static PNG are raster exports; the SVG is the editable vector source. The cards, headers, icons, and learning path remain static SVG.
+`banner.svg` is the active README banner. `banner.gif` is the untouched rollback, and `banner-static.png` is regenerated from the final SVG base and serves both the reduced-motion source and the visible static link. The cards, headers, icons, and learning path remain static SVG.
