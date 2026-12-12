@@ -1,0 +1,128 @@
+{
+  "capturedAt": "2026-12-11T20:42:25.022Z",
+  "browser": {
+    "version": "159.0.4402.55",
+    "executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe"
+  },
+  "assets": {
+    "banner.gif": {
+      "bytes": 1192266
+    },
+    "banner.svg": {
+      "bytes": 8728
+    },
+    "banner-static.png": {
+      "bytes": 334548
+    }
+  },
+  "pages": [
+    {
+      "name": "desktop-dark",
+      "theme": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "column": 880,
+      "bannerRendered": {
+        "width": 880,
+        "height": 232
+      },
+      "gifNatural": {
+        "width": 1200,
+        "height": 315
+      },
+      "svgNatural": {
+        "width": 1200,
+        "height": 315
+      },
+      "docHeight": 1880,
+      "file": "qa\\stagec\\evidence\\desktop-dark.png",
+      "bytes": 574885
+    },
+    {
+      "name": "desktop-light",
+      "theme": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "column": 880,
+      "bannerRendered": {
+        "width": 880,
+        "height": 232
+      },
+      "gifNatural": {
+        "width": 1200,
+        "height": 315
+      },
+      "svgNatural": {
+        "width": 1200,
+        "height": 315
+      },
+      "docHeight": 1880,
+      "file": "qa\\stagec\\evidence\\desktop-light.png",
+      "bytes": 579310
+    },
+    {
+      "name": "mobile-dark",
+      "theme": "dark",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "column": 343,
+      "bannerRendered": {
+        "width": 343,
+        "height": 92
+      },
+      "gifNatural": {
+        "width": 1200,
+        "height": 315
+      },
+      "svgNatural": {
+        "width": 1200,
+        "height": 315
+      },
+      "docHeight": 1546,
+      "file": "qa\\stagec\\evidence\\mobile-dark.png",
+      "bytes": 176840
+    },
+    {
+      "name": "mobile-light",
+      "theme": "light",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "column": 343,
+      "bannerRendered": {
+        "width": 343,
+        "height": 92
+      },
+      "gifNatural": {
+        "width": 1200,
+        "height": 315
+      },
+      "svgNatural": {
+        "width": 1200,
+        "height": 315
+      },
+      "docHeight": 1546,
+      "file": "qa\\stagec\\evidence\\mobile-light.png",
+      "bytes": 176566
+    }
+  ],
+  "gif": {
+    "frames": 18,
+    "durationsMs": [
+      600
+    ],
+    "totalMs": 10800,
+    "exportedFrames": [
+      0,
+      9
+    ]
+  },
+  "reducedMotion": null
+}

@@ -1,0 +1,125 @@
+{
+  "static-vs-gif0": {
+    "meanMaxChannelDiff": 4.415,
+    "maxChannelDiff": 23,
+    "percentOver8": 5.746,
+    "percentOver24": 0,
+    "percentOver64": 0
+  },
+  "static-vs-svgbase": {
+    "meanMaxChannelDiff": 4.768,
+    "maxChannelDiff": 236,
+    "percentOver8": 3.195,
+    "percentOver24": 2.531,
+    "percentOver64": 1.966
+  },
+  "static-vs-svgvariant": {
+    "meanMaxChannelDiff": 4.659,
+    "maxChannelDiff": 236,
+    "percentOver8": 2.969,
+    "percentOver24": 2.551,
+    "percentOver64": 1.986
+  },
+  "gif0-vs-svg0": {
+    "meanMaxChannelDiff": 7.572,
+    "maxChannelDiff": 236,
+    "percentOver8": 10.131,
+    "percentOver24": 2.533,
+    "percentOver64": 1.965
+  },
+  "gif54-vs-svg54": {
+    "meanMaxChannelDiff": 7.859,
+    "maxChannelDiff": 236,
+    "percentOver8": 10.679,
+    "percentOver24": 3.163,
+    "percentOver64": 2.097
+  },
+  "sharpness2x": {
+    "static": {
+      "mean": 0,
+      "variance": 86.13,
+      "samples": 460800
+    },
+    "gif0": {
+      "mean": 0,
+      "variance": 86.38,
+      "samples": 460800
+    },
+    "gif54": {
+      "mean": 0,
+      "variance": 87.36,
+      "samples": 460800
+    },
+    "svg0": {
+      "mean": 0,
+      "variance": 166.89,
+      "samples": 460800
+    },
+    "svg54": {
+      "mean": 0,
+      "variance": 167.01,
+      "samples": 460800
+    },
+    "svgbase": {
+      "mean": 0,
+      "variance": 166.99,
+      "samples": 460800
+    },
+    "svgvariant": {
+      "mean": 0,
+      "variance": 167.05,
+      "samples": 460800
+    }
+  },
+  "small343": {
+    "static": {
+      "mean": -0.77,
+      "variance": 2092.5,
+      "samples": 30008
+    },
+    "gif0": {
+      "mean": -0.76,
+      "variance": 2071.23,
+      "samples": 30008
+    },
+    "gif54": {
+      "mean": -0.73,
+      "variance": 2090.67,
+      "samples": 30008
+    },
+    "svg0": {
+      "mean": -0.76,
+      "variance": 2332.33,
+      "samples": 30008
+    },
+    "svg54": {
+      "mean": -0.75,
+      "variance": 2325.49,
+      "samples": 30008
+    },
+    "svgbase": {
+      "mean": -0.75,
+      "variance": 2325.03,
+      "samples": 30008
+    },
+    "svgvariant": {
+      "mean": -0.75,
+      "variance": 2335.5,
+      "samples": 30008
+    }
+  },
+  "sources": {
+    "static": "../../repos/david-tarek/assets/banner-static.png",
+    "gif0": "frames/gif-0.png",
+    "gif54": "frames/gif-54.png",
+    "svg0": "frames/banner-0-render.png",
+    "svg54": "frames/banner-54-render.png",
+    "svgbase": "frames/banner-base-render.png",
+    "svgvariant": "frames/banner-base-variant-render.png"
+  },
+  "dimensions": {
+    "width": 1200,
+    "height": 315,
+    "upscale": "all images drawn at 2400x630; SVG rasterized by browser at 2x"
+  }
+}

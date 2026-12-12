@@ -1,0 +1,54 @@
+{
+  "no-preference": {
+    "media": "no-preference",
+    "currentSrc": "https://github.com/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner.svg",
+    "srcAttr": "/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner.svg",
+    "naturalWidth": 1200,
+    "naturalHeight": 315,
+    "renderedWidth": 861,
+    "renderedHeight": 226,
+    "pictureHtml": "<picture>\n    <source media=\"(prefers-reduced-motion: reduce)\" srcset=\"/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner-static.png\">\n    <img src=\"/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner.svg\" alt=\"David Tarek — Computer Science student at Ain Shams University. Backend-first, building strong C++ foundations. Cairo, Egypt.\" width=\"100%\" style=\"visibility: visible; max-width: 100%;\">\n  </picture>",
+    "sources": [
+      {
+        "media": "(prefers-reduced-motion: reduce)",
+        "srcset": "/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner-static.png"
+      }
+    ],
+    "themedPictureCount": 1,
+    "screenshotA": "qa\\stagec\\evidence\\github-render\\no-preference-a.png",
+    "screenshotB": "qa\\stagec\\evidence\\github-render\\no-preference-b.png",
+    "hashA": "926af9b346bc2c0d7aa069d294208c38af3cdb9af5a1d74a49a860395a04127f",
+    "hashB": "9a75e81220fad2936027115656db78300b55e45ee246bfd54e5b5232d8473bad",
+    "identical": false,
+    "fileBytes": [
+      146874,
+      146924
+    ]
+  },
+  "reduce": {
+    "media": "reduce",
+    "currentSrc": "https://github.com/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner-static.png",
+    "srcAttr": "/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner.svg",
+    "naturalWidth": 1200,
+    "naturalHeight": 315,
+    "renderedWidth": 861,
+    "renderedHeight": 226,
+    "pictureHtml": "<picture>\n    <source media=\"(prefers-reduced-motion: reduce)\" srcset=\"/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner-static.png\">\n    <img src=\"/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner.svg\" alt=\"David Tarek — Computer Science student at Ain Shams University. Backend-first, building strong C++ foundations. Cairo, Egypt.\" width=\"100%\" style=\"visibility: visible; max-width: 100%;\">\n  </picture>",
+    "sources": [
+      {
+        "media": "(prefers-reduced-motion: reduce)",
+        "srcset": "/david-tarek/david-tarek/raw/probe/readme-render-final/assets/banner-static.png"
+      }
+    ],
+    "themedPictureCount": 1,
+    "screenshotA": "qa\\stagec\\evidence\\github-render\\reduce-a.png",
+    "screenshotB": "qa\\stagec\\evidence\\github-render\\reduce-b.png",
+    "hashA": "e94e9179dd25f354925793cbf5064b5827f66485550c587176647ff36f0ebd93",
+    "hashB": "e94e9179dd25f354925793cbf5064b5827f66485550c587176647ff36f0ebd93",
+    "identical": true,
+    "fileBytes": [
+      156301,
+      156301
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "no-preference": {
+    "media": "no-preference",
+    "currentSrc": "http://127.0.0.1:8765/repos/david-tarek/assets/banner.svg",
+    "src": "../../repos/david-tarek/assets/banner.svg",
+    "naturalWidth": 1200,
+    "naturalHeight": 315,
+    "sources": [
+      {
+        "media": "(prefers-reduced-motion: reduce)",
+        "srcset": "../../repos/david-tarek/assets/banner-static.png"
+      }
+    ],
+    "screenshotA": "qa\\stagec\\evidence\\reduced-picture\\no-preference-a.png",
+    "screenshotB": "qa\\stagec\\evidence\\reduced-picture\\no-preference-b.png",
+    "hashA": "6e1aa7e54fe52b2bf9127cc1d2ce5a8ff125459348abf61f7233fa27a4c968ee",
+    "hashB": "0e5a2507a568eb46d9a3b873b9fc40e3bf467d61801d7103c946687f0116af5c",
+    "identical": false,
+    "fileBytes": [
+      150581,
+      157084
+    ]
+  },
+  "reduce": {
+    "media": "reduce",
+    "currentSrc": "http://127.0.0.1:8765/repos/david-tarek/assets/banner-static.png",
+    "src": "../../repos/david-tarek/assets/banner.svg",
+    "naturalWidth": 1200,
+    "naturalHeight": 315,
+    "sources": [
+      {
+        "media": "(prefers-reduced-motion: reduce)",
+        "srcset": "../../repos/david-tarek/assets/banner-static.png"
+      }
+    ],
+    "screenshotA": "qa\\stagec\\evidence\\reduced-picture\\reduce-a.png",
+    "screenshotB": "qa\\stagec\\evidence\\reduced-picture\\reduce-b.png",
+    "hashA": "7fe5a660f6881e49c798708ac3468102e01a19273d81c38ef86780b446df1ce2",
+    "hashB": "7fe5a660f6881e49c798708ac3468102e01a19273d81c38ef86780b446df1ce2",
+    "identical": true,
+    "fileBytes": [
+      161608,
+      161608
+    ]
+  }
+}
